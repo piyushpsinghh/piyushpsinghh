@@ -68,13 +68,13 @@ My GitHub reflects projects on automation, business insights, and real-world dat
 
 ## 📊 Projects
 
+### [Financial Analysis Dashboard](https://github.com/piyushpsinghh/Financial_Analysis)
+Designed an end-to-end financial analytics solution to automate data collection, processing, and visualization. Extracted and combined Excel data from email attachments using Python, stored it in Google Drive, and connected it to Power BI for real-time insights. The dashboard displays key KPIs like revenue, expenses, and profit trends to support strategic business decisions through interactive visuals, DAX measures, and drill-through features.
+
 ### [Election_Candidate_Analysis](https://github.com/piyushpsinghh/Election_Candidate_Analysis)  
 End-to-end data pipeline for West Bengal Election. Scraped with Selenium & BeautifulSoup, cleaned with Pandas, stored in MySQL, and visualized in Power BI with insights into candidate data.
 
-### [Instahyre_JobAnalysis](https://github.com/piyushpsinghh/instahyre_JobAnalysis)  
-Scraped Instahyre to analyze job trends, locations, and departments. Developed dashboard using Python, Excel, and Power BI to empower job seekers with data.
-
 ### [Job_Recommender](https://github.com/piyushpsinghh/Job_Recommender)  
-A Streamlit-based ML app recommending jobs based on user skills. Used Scikit-learn for modeling, HTML/CSS/JS for frontend, and Pandas/Numpy for data manipulation.
+Developed an end-to-end solution combining job trend analysis and personalized job recommendations. Scraped Instahyre to analyze job locations, departments, and hiring patterns using Python, Excel, and Power BI. Built a Streamlit-based ML app that recommends jobs based on user-entered skills, leveraging Scikit-learn for modeling and HTML/CSS/JS for frontend. Enabled job seekers to explore market insights and get role suggestions tailored to their skillset.
 
 ---
