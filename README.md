@@ -1,82 +1,80 @@
-<h1 align = "center" >Hey there, I'm <a  href="https://github.com/piyushpsinghh"> Piyush Pratap Singh </a> <img  src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px"></h1>
-<h2 align="center"> Data Analyst & Science   Enthusiast from India </h2>
+<h1 align="center">Hey there, I'm <a href="https://github.com/piyushpsinghh">Piyush Pratap Singh</a> <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px"></h1>
+<h2 align="center">Data Analyst | Python Developer | Power BI Enthusiast from India 🇮🇳</h2>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/piyushpsinghh">
+    <img alt="Linkedin" src="https://img.shields.io/badge/-Piyush%20Pratap%20Singh-30302f?style=flat&logo=linkedin&logoColor=white">
+  </a>
+  <a href="mailto:piyushpsinghh@gmail.com">
+    <img alt="Gmail" src="https://img.shields.io/badge/piyushpsinghh@gmail.com-30302f?style=flat&logo=Gmail&logoColor=red">
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=piyushpsinghh&style=plastic" alt="Profile Views">
+</p>
 
- 
-[![linkedin badge](https://img.shields.io/badge/-Piyush%20Pratap%20Singh-30302f?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/piyushpsinghh)   [![Gmail Badge](https://img.shields.io/badge/piyushpsinghh@gmail.com-30302f?style=flat&logo=Gmail&logoColor=red)](mailto:piyushpsinghh@gmail.com)    <img src="https://komarev.com/ghpvc/?username=piyushpsinghh&style=plastic" />
+---
 
-<br>
-Hi there! I'm a BCA graduate and a professional Data Analyst with 1.5 years of experience in transforming raw data into actionable insights. Skilled in Python, SQL, Power BI, Excel, and automation, I specialize in data extraction, statistical analysis, and visualization to drive business growth.
+Hi there! 👋 I'm a BCA graduate and a professional **Data Analyst** with over 1.8 years of hands-on experience transforming raw data into powerful business insights.
 
-At FMI Limited, I work on data analysis, business intelligence, and process automation. My key tasks include developing interactive dashboards, optimizing reporting systems, monitoring KPIs, and automating data workflows to improve efficiency. I also handle market research, competitor analysis, and pricing strategies to support decision-making.
+Currently, I work at **FMI Limited (Freemans Group)** where I drive analytics, reporting automation, and business intelligence solutions. My core responsibilities include:
+- Developing interactive **Power BI dashboards**
+- Automating **data workflows** and reporting systems using Python & Excel
+- Conducting **KPI analysis** for 45+ sales personnel
+- Performing **market research**, **ecommerce price tracking**, and **product launch analysis**
+- Building tools for **logistics audit**, **customer enrichment**, and **competitor benchmarking**
 
-My GitHub showcases projects on automation, data analytics, and business intelligence, reflecting my passion for solving complex problems and driving innovation. Always eager to learn and explore new challenges, I’m excited to connect and dive deeper into the world of data! Let's connect and explore the world of data together!<br>
+My GitHub reflects projects on automation, business insights, and real-world data problems. I'm passionate about using data to tell stories, uncover patterns, and help companies make better decisions.
 
+---
 
-- 🌱 I’m currently focusing on Data analytics and learing new tools.
-- 💬 I’m looking forward to contribute to Open Source Projects.
-- ⚡ Fun fact: There are 10 types of people in this world those who understand binary and those who don't :)
-- Show ❤ by giving⭐to my Repositories, at least your star could make someone's day 😄.
+- 🌱 Currently exploring advanced analytics tools and techniques
+- 💬 Always open to collaborating on **open-source** & **data science** projects
+- ⚡ Fun fact: "There are 10 types of people in the world — those who understand binary and those who don't."
+- ⭐ If my work helped you, a star 🌟 would mean a lot!
 
-</div>
+---
 
-<br>
+## 🛠️ Skills & Tools
 
-## Languages and Tools:
-<div>
- 
-* **Data Storage:** MySQL.
+**Languages & Databases:**  
+`Python`, `MySQL`, `Excel (Advanced)`, `SQL`, `Power BI`
 
-* **Data Processing and Analytics:** Excel,Python, Pandas, Numpy, and NLTK.
-  
-* **Data Visualization:** Seaborn, Matplotlib, Power Bi and Excel.
+**Libraries & Tools:**  
+`NumPy`, `Pandas`, `Matplotlib`, `Seaborn`, `Scikit-learn`, `NLTK`, `Selenium`, `BeautifulSoup`, `Requests`, `PyMySQL`, `SQLAlchemy`
 
-* **Machine Learning Modeling:** Classification, Regression, and Clusterization.
+**Key Areas:**  
+- Data Cleaning & EDA  
+- Dashboard Development  
+- Automation & Web Scraping  
+- Classification, Regression, Clustering  
+- Product & Market Research  
+- KPI & Performance Reporting  
 
-* **Webscraping:** Selenium web-driver, Beautifulsoup, and requests.
-
-* **Automation tool:** Selenium.
-
-* **Python Library** NumPy,Pandas,Pymysql, SqlAlchemy, Scikitlearn, Scipy, NLTK.
-</div>
-
- <br>
 <div align="center">
-
-<img src="https://img.icons8.com/color/48/null/python--v1.png"/> <img src="https://img.icons8.com/color/48/null/numpy.png"/> <img src="https://img.icons8.com/color/48/null/pandas.png"/> <img src="https://img.icons8.com/color/48/null/selenium-test-automation.png"/>
-<a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> </a> 
-<img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="50" height="50"/>
-<a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> </a> 
-<img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="50" height="50"/>  <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="45" height="45"/> <img src="https://img.icons8.com/color/48/null/power-bi.png"/><img src="https://img.icons8.com/color/48/null/ms-excel.png"/> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="50" height="50"/> <img width="48" height="48" src="https://img.icons8.com/fluency/48/google-sheets.png" alt="google-sheets"/> <img width="48" height="48" src="https://img.icons8.com/color/48/ms-powerpoint--v1.png" alt="ms-powerpoint--v1"/>
-
+  <img src="https://img.icons8.com/color/48/null/python--v1.png"/>
+  <img src="https://img.icons8.com/color/48/null/numpy.png"/>
+  <img src="https://img.icons8.com/color/48/null/pandas.png"/>
+  <img src="https://img.icons8.com/color/48/null/selenium-test-automation.png"/>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" width="50" height="50"/>
+  <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" width="50" height="50"/>
+  <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" width="45" height="45"/>
+  <img src="https://img.icons8.com/color/48/null/power-bi.png"/>
+  <img src="https://img.icons8.com/color/48/null/ms-excel.png"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="50" height="50"/>
+  <img src="https://img.icons8.com/fluency/48/google-sheets.png"/>
+  <img src="https://img.icons8.com/color/48/ms-powerpoint--v1.png"/>
 </div>
-<br>
 
-## Projects
+---
 
-* ### [Election_Candidate_Analysis](https://github.com/piyushpsinghh/Election_Candidate_Analysis)
+## 📊 Projects
 
-    Executed end-to-end data analysis on West Bengal election candidates' data. Utilized Selenium and BeautifulSoup for scraping, NumPy & Pandas for data cleaning, and MySQL for storage. Created an automated data pipeline to load data into MySQL. Developed interactive Power BI dashboard with Power Query, DAX, and data visualization for actionable insights.  
+### [Election_Candidate_Analysis](https://github.com/piyushpsinghh/Election_Candidate_Analysis)  
+End-to-end data pipeline for West Bengal Election. Scraped with Selenium & BeautifulSoup, cleaned with Pandas, stored in MySQL, and visualized in Power BI with insights into candidate data.
 
-  
-* ### [Instahyre_JobAnalysis](https://github.com/piyushpsinghh/instahyre_JobAnalysis)
+### [Instahyre_JobAnalysis](https://github.com/piyushpsinghh/instahyre_JobAnalysis)  
+Scraped Instahyre to analyze job trends, locations, and departments. Developed dashboard using Python, Excel, and Power BI to empower job seekers with data.
 
-    Developed a data-driven dashboard using Python (Selenium, Pandas) to extract insights from Instahyre's website. Empowered jobseekers with current job trends, preferred locations, technologies, and departments through data analysis. Tech Stack: Python (Selenium, Pandas), MySQL, Excel, PowerPoint
-    
+### [Job_Recommender](https://github.com/piyushpsinghh/Job_Recommender)  
+A Streamlit-based ML app recommending jobs based on user skills. Used Scikit-learn for modeling, HTML/CSS/JS for frontend, and Pandas/Numpy for data manipulation.
 
-* ### [Job_Recommender](https://github.com/piyushpsinghh/Job_Recommender)
-
-   Built a web-based job recommendation model using machine learning with Streamlit. Trained algorithms in Jupyter Notebook using Scikit-Learn, NumPy, and Pandas for data processing and modeling. Implemented user-friendly web pages with HTML, CSS, and JavaScript. The model recommends job openings, experience, departments, and companies based on the user's skill set preferences.
-
-
-##
-<br>
-<div align="center">
- 
-![GitHub streak stats](https://streak-stats.demolab.com/?user=piyushpsinghh&theme=radical)  
-
-</div>
- 
- 
- 
- 
+---
