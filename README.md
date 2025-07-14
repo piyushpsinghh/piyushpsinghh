@@ -18,7 +18,6 @@ Hi there! 👋 I'm a BCA graduate and a professional **Data Analyst** with over 
 Currently, I work at **FMI Limited (Freemans Group)** where I drive analytics, reporting automation, and business intelligence solutions. My core responsibilities include:
 - Developing interactive **Power BI dashboards**
 - Automating **data workflows** and reporting systems using Python & Excel
-- Conducting **KPI analysis** for 45+ sales personnel
 - Performing **market research**, **ecommerce price tracking**, and **product launch analysis**
 - Building tools for **logistics audit**, **customer enrichment**, and **competitor benchmarking**
 
