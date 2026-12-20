@@ -1,5 +1,5 @@
 <h1 align="center">Hey there, I'm <a href="https://github.com/piyushpsinghh">Piyush Pratap Singh</a> <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px"></h1>
-<h2 align="center">Data Analyst | SQL · Python · Power BI | Process Automation Specialist from India 🇮🇳</h2>
+<h2 align="center">Data Analyst | SQL · Python · Power BI | Automation & Applied AI | Gurugram, India 🇮🇳</h2>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/piyushpsinghh">
@@ -13,23 +13,24 @@
 
 ---
 
-Hi there! 👋 I'm a Data Analyst with **3 + years of experience** turning raw data into measurable business impact — reducing reporting time from a week to 30 minutes, improving incentive processing accuracy by 70%, and driving 20% eCommerce revenue growth through competitor intelligence models.
+Hi there! 👋 I'm a Data Analyst with **3+ years of experience** turning raw data into measurable business impact: cutting reporting time from a week to 30 minutes, improving incentive processing accuracy by 70%, and supporting 20% eCommerce revenue growth through competitor intelligence models.
 
 Currently, I work at **Midland Credit Management (Encore Capital Group)**, where I focus on:
 - Automating **incentive processing workflows** using Excel Macros and VBA
 - Building **Power BI dashboards** for real-time collections performance tracking
-- Optimizing **SQL queries** and ensuring data integrity post-database migration
+- Optimizing **SQL queries** and ensuring data integrity after a database migration
 - Streamlining **cross-functional MIS reporting** across operations and compliance teams
 
 Previously, at **FMI Limited (Freemans Group)**, I built Python web scraping pipelines to monitor 450+ competitor SKUs daily, automated MIS KPI reporting for 60+ employees, and led market research that informed 3 successful product launches.
 
-I work end-to-end — from raw data extraction and transformation to executive-ready dashboards — across **financial services, eCommerce, and market research** domains.
+I work end to end, from raw data extraction and transformation to executive-ready dashboards, across **financial services, eCommerce, and market research**.
 
 ---
 
-- 🌱 Currently exploring advanced analytics and ML techniques
-- 💬 Always open to collaborating on **open-source** & **data science** projects
-- ⚡ Fun fact: "There are 10 types of people in the world — those who understand binary and those who don't."
+- 🔭 Currently building **RAG applications** and **cloud data pipelines** (Databricks, Azure)
+- 🌱 Exploring advanced analytics, ML workflows and LLM evaluation
+- 💬 Open to collaborating on **data analytics**, **data science** and **open-source** projects
+- 📫 Reach me at **piyushpsinghh@gmail.com**
 - ⭐ If my work helped you, a star 🌟 would mean a lot!
 
 ---
@@ -40,26 +41,27 @@ I work end-to-end — from raw data extraction and transformation to executive-r
 `Python`, `SQL (MySQL)`, `NoSQL`, `Excel (Macros, VBA)`
 
 **BI & Reporting:**  
-`Power BI (DAX, Power Query, Data Modeling)`, `Excel (Pivot Tables)`
+`Power BI (DAX, Power Query, Data Modeling)`, `Excel (Pivot Tables)`, `Databricks SQL / Lakeview Dashboards`
 
 **Data Engineering & Libraries:**  
-`Pandas`, `NumPy`, `SQLAlchemy`, `BeautifulSoup`, `Selenium`, `IMAP/API Integration`
+`Pandas`, `NumPy`, `PySpark`, `Delta Lake`, `SQLAlchemy`, `BeautifulSoup`, `Selenium`, `IMAP/API Integration`
 
 **Visualization:**  
 `Matplotlib`, `Seaborn`, `Power BI Dashboards`
 
 **Cloud & Tools:**  
-`Google Cloud Platform (GCP)`, `Google Drive API`, `Outlook Automation`, `MySQL Workbench`
+`Azure (Data Engineering)`, `Azure Synapse`, `Azure Analytics`, `Microsoft Fabric`, `Databricks`, `ETL`, `Data Pipelines`
 
-**ML Fundamentals:**  
-`Scikit-learn`, `Regression`, `Classification`, `Feature Engineering`
+**ML & Applied AI:**  
+`Scikit-learn`, `Regression`, `Classification`, `Feature Engineering`, `Generative AI`, `LLMs`, `Claude`, `ChatGPT`, `RAG`, `LangChain`, `Vector Databases`, `Qdrant`, `FastAPI`
 
 **Key Areas:**  
 - Data Cleaning & EDA
 - Dashboard Development
 - Automation & Web Scraping
-- ETL Pipeline Design & KPI Framework Design
+- ETL / Medallion Pipeline Design & KPI Framework Design
 - Product & Market Research
+- Retrieval-Augmented Generation (RAG)
 - Agile Cross-Functional Delivery
 
 <div align="center">
@@ -80,13 +82,21 @@ I work end-to-end — from raw data extraction and transformation to executive-r
 
 ## 📊 Key Projects
 
+### [Zomato Helpdesk RAG — Grounded Support Chatbot](https://github.com/piyushpsinghh/Zomato-helpdesk-rag)
+Built a retrieval-augmented helpdesk for customers, employees and restaurant owners that answers only from indexed documents and shows its sources. Multi-format ingestion (PDF, DOCX, CSV, JSON, HTML, Markdown, text) with OCR for scanned PDFs, file-type-specific chunking, idempotent indexing with stable IDs, and streamed answers with citations. Unofficial demo project, not affiliated with Zomato.  
+**Tech:** Python, LangChain, Qdrant, OpenRouter, FastAPI, JavaScript
+
+### [Amazon Vacuum Cleaner Market Research](https://github.com/piyushpsinghh/amazon-vacuum-cleaner-market-research)
+Product R&D case study for launching a vacuum cleaner brand on Amazon India. Combined marketplace data with import/export customs data (HS Code 8508) and statistical analysis to size demand, benchmark competitors and shape a launch recommendation, delivered as a 10-slide deck.  
+**Tech:** Helium 10, Customs Data, Excel, Statistical Analysis, PowerPoint
+
+### [Databricks Retail Sales Analytics — Medallion Pipeline](https://github.com/piyushpsinghh/retail-sales-analytics-databricks.git)
+Built an end-to-end Bronze → Silver → Gold pipeline on Databricks to turn raw retail transactions into business-ready metrics, covering Revenue, Average Order Value, Repeat Customer Rate and Return Rate, with Lakeview dashboards on top.  
+**Tech:** PySpark, Delta Lake, Databricks SQL, Lakeview Dashboards
+
 ### [Financial Analysis Automation — Power BI & Python Pipeline](https://github.com/piyushpsinghh/Financial_Analysis)
 Engineered an automated daily pipeline to ingest and process 25+ financial data files from email (IMAP) and Google Drive, reducing manual processing time by 40% and eliminating data errors. Designed Power BI dashboards to surface credit behavior trends, enabling identification of high-LTV customer segments.  
 **Tech:** Python, Pandas, IMAP, GCP, Google Drive API, Power BI, Excel, Outlook Automation
-
-### End-to-End Import Market Study & Dashboard
-Extracted and analyzed 100,000+ import records from EXIM portals using SQL and Python to map TAM, pricing bands, demand patterns, and competitive positioning. Built an interactive Power BI dashboard that cut manual analysis time by 40%.  
-**Tech:** SQL, Python, Power BI, Excel, Ex-Im Cloud
 
 ### [West Bengal Election Data Analysis & Dashboard](https://github.com/piyushpsinghh/Election_Candidate_Analysis)
 Built a complete ETL pipeline using Python (BeautifulSoup, Selenium) to scrape electoral data, clean and transform it, and load it into a structured MySQL database. Developed a live-connected Power BI dashboard visualizing candidate demographics and constituency-level representation.  
@@ -103,6 +113,7 @@ Developed an end-to-end solution combining job trend analysis and personalized j
 - **Bachelor of Computer Applications (Computer Science)** — Vivekananda Institute of Professional Studies, Delhi · GPA: 9.3/10.0 (2020 – 2023)
 - **Data Science & Analytics** — Masai School (NSDC Certified) · Aug 2023
 - **McKinsey Forward Program** — McKinsey & Company · Jul 2025
+- **Azure Data Engineer Masterclass** — Udemy · Sep 2026
 
 ---
 
